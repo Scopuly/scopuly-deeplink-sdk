@@ -1,0 +1,19 @@
+{
+  "name": "scopuly-deeplink-sdk",
+  "private": true,
+  "description": "Monorepo for @scopuly/deeplink-sdk and @scopuly/deeplink-react",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "examples/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @scopuly/deeplink-sdk && npm run build -w @scopuly/deeplink-react",
+    "build:examples": "npm run build --workspace example-react-vite --workspace example-vanilla-html --workspace example-nextjs",
+    "clean": "rm -rf packages/*/dist examples/*/dist",
+    "typecheck": "npm run typecheck -w @scopuly/deeplink-sdk && npm run typecheck -w @scopuly/deeplink-react"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

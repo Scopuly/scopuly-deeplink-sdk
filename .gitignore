@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.turbo/
+*.log
+.DS_Store
+*.local
+.env
+.env.*
+coverage/
+examples/**/.next/
+examples/**/dist/
+
+.idea/
+.vscode/*
+!.vscode/extensions.json

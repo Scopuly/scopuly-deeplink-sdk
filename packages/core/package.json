@@ -1,0 +1,52 @@
+{
+  "name": "@scopuly/deeplink-sdk",
+  "version": "0.1.0",
+  "description": "TypeScript helpers for Stellar SEP-0007 links and Scopuly Wallet web flows.",
+  "license": "MIT",
+  "author": "Scopuly",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Scopuly/scopuly-deeplink-sdk.git",
+    "directory": "packages/core"
+  },
+  "bugs": {
+    "url": "https://github.com/Scopuly/scopuly-deeplink-sdk/issues"
+  },
+  "homepage": "https://github.com/Scopuly/scopuly-deeplink-sdk#readme",
+  "keywords": [
+    "stellar",
+    "scopuly",
+    "sep-0007",
+    "deeplink",
+    "payments",
+    "wallet",
+    "typescript"
+  ],
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean --sourcemap",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.6",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  }
+}

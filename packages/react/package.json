@@ -1,0 +1,48 @@
+{
+  "name": "@scopuly/deeplink-react",
+  "version": "0.1.0",
+  "description": "React helpers for SEP-0007 Stellar links and Scopuly Wallet shortcuts.",
+  "license": "MIT",
+  "author": "Scopuly",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Scopuly/scopuly-deeplink-sdk.git",
+    "directory": "packages/react"
+  },
+  "bugs": {
+    "url": "https://github.com/Scopuly/scopuly-deeplink-sdk/issues"
+  },
+  "homepage": "https://github.com/Scopuly/scopuly-deeplink-sdk#readme",
+  "keywords": ["stellar", "scopuly", "react", "sep-0007", "wallet"],
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup src/index.tsx --format esm,cjs --dts --clean --sourcemap --external react",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "peerDependencies": {
+    "react": ">=17"
+  },
+  "dependencies": {
+    "@scopuly/deeplink-sdk": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.27",
+    "react": "^18.3.1",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  }
+}
